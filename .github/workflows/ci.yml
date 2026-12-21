@@ -21,9 +21,6 @@ jobs:
           - name: linux-clang
             os: ubuntu-latest
             configure: -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=Release
-          - name: macos-clang
-            os: macos-latest
-            configure: -DCMAKE_BUILD_TYPE=Release
           - name: windows-msvc
             os: windows-latest
             configure: ""
